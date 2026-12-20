@@ -1,0 +1,9 @@
+# クライアント機密を誤ってpushしないための設定
+# 案件フォルダは雛形(_template)以外すべて除外
+01_projects/*
+!01_projects/_template/
+00_inbox/*
+!00_inbox/.gitkeep
+# 一時ファイル
+~$*
+.DS_Store
